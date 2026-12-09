@@ -1,20 +1,20 @@
 {
-  "name": "opentimelineio",
-  "package": "OpenTimelineIO",
-  "version": "1.0.0",
-  "title": "مكتبة opentimelineio — مكتبة opentimelineio للغة APL للغة APL",
-  "description": "مكتبة opentimelineio للغة APL. كلمات عربية للغة APL تلف حزمة opentimelineio.",
-  "entry": "opentimelineio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "OpenTimelineIO"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opentimelineio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opentimelineio"
+ "name": "opentimelineio",
+ "package": "OpenTimelineIO",
+ "version": "1.0.0",
+ "title": "مكتبة opentimelineio للغة APL",
+ "description": "مكتبة opentimelineio للغة APL. كلمات عربية للغة APL تلف حزمة opentimelineio.",
+ "entry": "opentimelineio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "OpenTimelineIO"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opentimelineio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opentimelineio"
 }
